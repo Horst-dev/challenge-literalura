@@ -29,6 +29,7 @@ idioma do livro, gênero e quantidade de downloads disponíveis.
 Durante o desenvolvimento foram utilizadas tecnologias como Spring Data JPA para persistência
 de dados e PostgreSQL como banco de dados da aplicação.
 
+Ps: houve um problema com os commits, antes de rodar a aplicação crie uma pasta .mvn e coloque o wrapper dentro dela para que não haja problema, só para ter certeza.
 </p>
 
 ## Temas abordados
@@ -41,4 +42,5 @@ de dados e PostgreSQL como banco de dados da aplicação.
 - Consumo de API
 - Manipulação de JSON
 - Spring Boot
+
 
