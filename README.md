@@ -10,7 +10,6 @@ Oracle Next Education.
 </p>
 
 <div align="center">
-<img src="/imagens/badge.png" alt="Badge do desafio">
 </div>
 
 # Para conhecer a API utilizada
@@ -42,3 +41,4 @@ de dados e PostgreSQL como banco de dados da aplicação.
 - Consumo de API
 - Manipulação de JSON
 - Spring Boot
+
